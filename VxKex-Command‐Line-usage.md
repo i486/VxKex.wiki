@@ -39,14 +39,13 @@ Below is a detailed guide to the command-line parameters available for `KexCfg`
   - Takes one or more of the `KEX_STRONGSPOOF_*` bit flags
   - Flags are defined in [KexDll.h](https://github.com/i486/VxKex/blob/a5e41605cae9f68276a84c4d7da952f12ee5c421/00-Common%20Headers/KexDll.h#L121)
 
-
-## Default Behavior
-Any parameters not specified on the command line will use their default values.
-
 ## Notes
+- Any parameters not specified on the command line will use their default values.
 - All boolean parameters accept case-insensitive values
 - Version spoofing can be configured using either decimal values or predefined string constants
-- Strong Version Reporting options must be specified using hexadecimal flags
+- Strong spoofing options must be specified using hexadecimal flags
+- Always use quotes around file paths that contain spaces
+- Commands can be combined as needed for more complex configurations
 
 ## Usage Examples
 
@@ -85,15 +84,5 @@ KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN10 
 # Full configuration with all options
 KexCfg.exe /EXE:"C:\Program Files\AnyDesk\AnyDesk.exe" /ENABLE:YES /WINVERSPOOF:WIN10 /STRONGSPOOF:2 /DISABLEFORCHILD:YES /DISABLEAPPSPECIFIC:YES
 ```
-## Result:
+### Result after running Full configuration with all options:
 ![image](https://github.com/user-attachments/assets/5870c973-8f65-4dd3-b838-4163527f8e27)
-
-## Default Behavior
-Any parameters not specified on the command line will use their default values.
-
-## Notes
-- All boolean parameters accept case-insensitive values
-- Version spoofing can be configured using either decimal values or predefined string constants
-- Strong spoofing options must be specified using hexadecimal flags
-- Always use quotes around file paths that contain spaces
-- Commands can be combined as needed for more complex configurations
