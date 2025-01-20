@@ -49,7 +49,7 @@ Below is a detailed guide to the command-line parameters available for `KexCfg`
 
 ## Usage Examples
 
-### Basic Enable/Disable
+**Basic Enable/Disable**
 ```bash
 # Enable VxKex for a specific application
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:1
@@ -58,7 +58,7 @@ KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:1
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:0
 ```
 
-### Child Process Configuration
+**Child Process Configuration**
 ```bash
 # Enable VxKex and enable for child processes
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /DISABLEFORCHILD:NO
@@ -67,7 +67,7 @@ KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /DISABLEFORCHILD:NO
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /DISABLEFORCHILD:YES
 ```
 
-### Version Spoofing
+**Version Spoofing**
 ```bash
 # Enable VxKex with Windows 11 version spoofing
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN11
@@ -76,7 +76,7 @@ KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN11
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN8 /STRONGSPOOF:3
 ```
 
-### Combined Settings
+**Combined Settings**
 ```bash
 # Enable VxKex with Windows 10 spoofing, enable child processes, disable app-specific hacks
 KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN10 /DISABLEFORCHILD:NO /DISABLEAPPSPECIFIC:YES
@@ -84,5 +84,6 @@ KexCfg.exe /EXE:"C:\Program Files\MyApp\App.exe" /ENABLE:YES /WINVERSPOOF:WIN10 
 # Full configuration with all options
 KexCfg.exe /EXE:"C:\Program Files\AnyDesk\AnyDesk.exe" /ENABLE:YES /WINVERSPOOF:WIN10 /STRONGSPOOF:2 /DISABLEFORCHILD:YES /DISABLEAPPSPECIFIC:YES
 ```
-### Result after running Full configuration with all options:
+Result after running Full configuration with all options:
+
 ![image](https://github.com/user-attachments/assets/5870c973-8f65-4dd3-b838-4163527f8e27)
