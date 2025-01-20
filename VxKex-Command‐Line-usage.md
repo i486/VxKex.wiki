@@ -1,5 +1,3 @@
-# VxKex Command-Line Usage
-
 ## Overview
 KexCfg.exe is the configuration tool included with VxKex that allows users to customize both global settings and application-specific configurations. While it primarily operates through a graphical interface, it can also be used as a command-line tool to configure all VxKex options for individual executables.  
 
