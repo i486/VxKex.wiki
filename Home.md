@@ -1,1 +1,1 @@
-Welcome to the VxKex wiki!
+* [VxKex Command‐Line usage](https://github.com/i486/VxKex/wiki/VxKex-Command%E2%80%90Line-usage)
